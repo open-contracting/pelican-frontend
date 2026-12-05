@@ -1,7 +1,5 @@
 minimumReleaseAge: 10080
 trustPolicy: no-downgrade
-trustPolicyExclude:
-  - chokidar@4.0.3
 allowBuilds:
   '@parcel/watcher': false
   esbuild: false
